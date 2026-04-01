@@ -28,8 +28,8 @@ export default function Header() {
       </div>
 
       <div className="header-right">
-        {/* Role Toggle */}
-        <div className="role-toggle">
+        {/* Role Toggle — Desktop (buttons) */}
+        <div className="role-toggle role-toggle--desktop">
           <button
             className={`role-option ${state.role === 'viewer' ? 'role-option--active' : ''}`}
             onClick={() => dispatch({ type: 'SET_ROLE', payload: 'viewer' })}
@@ -43,6 +43,17 @@ export default function Header() {
             Admin
           </button>
         </div>
+
+        {/* Role Toggle — Mobile (select dropdown) */}
+        <select
+          className="role-select--mobile select-field"
+          value={state.role}
+          onChange={(e) => dispatch({ type: 'SET_ROLE', payload: e.target.value })}
+          aria-label="Switch role"
+        >
+          <option value="viewer">👁 Viewer</option>
+          <option value="admin">🔧 Admin</option>
+        </select>
 
         {/* Theme Toggle */}
         <button
