@@ -138,4 +138,4 @@ Roles are simulated client-side. Switching between **Viewer** and **Admin** via 
 
 ---
 
-*Built for evaluation purposes. Designed to demonstrate frontend architecture, UI/UX thinking, and attention to detail.*
+
